@@ -1,0 +1,10 @@
+Flask
+requests
+google-generativeai
+aiohttp
+beautifulsoup4 
+streamlit
+requests
+beautifulsoup4
+aiohttp
+google-generativeai
